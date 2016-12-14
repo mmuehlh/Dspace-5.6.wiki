@@ -1,7 +1,7 @@
 # Documentation
 
 ## Automatic metadata import in deposit workflow
-``The extension requires the following entries in dspac.cfg:`
+`The extension requires the following entries in dspac.cfg:`
 `Address parameter `
 
 `doi.url=http://www.crossref.org/openurl/?pid=<your crossref pid>&format=unixref&noredirect=true&id=doi:`
@@ -17,6 +17,6 @@
 `crosswalk.submission.DOI.stylesheet = crosswalks/crossref_dim.xsl`
 
 `#Configure XSLT-driven submission crosswalk for PPN via CrossRef`
-`crosswalk.submission.FSID.stylesheet = crosswalks/ppn_dim.xsl`
+`crosswalk.submission.PPN.stylesheet = crosswalks/ppn_dim.xsl`
 
 `
